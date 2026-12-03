@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asif Ali — Mehndi, Barat & Walima Invitation</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(160deg, #1b120e 0%, #332017 50%, #1c130f 100%);
+      color: #f7efe2;
+      min-height: 100vh;
+      padding: 24px 14px;
+    }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #241712;
+      border: 1.5px solid #c89d54;
+      border-radius: 18px;
+      padding: 32px 22px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.55);
+      text-align: center;
+    }
+    .bismillah {
+      font-size: 26px;
+      color: #e5be76;
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+    .sub-top {
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #d9c5a3;
+      margin-bottom: 14px;
+    }
+    .hosts {
+      font-size: 20px;
+      font-weight: bold;
+      color: #fff6e5;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    .request-line {
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      color: #d8c29e;
+      margin-bottom: 18px;
+    }
+    h1.groom {
+      font-size: 46px;
+      color: #f2c879;
+      margin: 8px 0 12px;
+      font-weight: normal;
+    }
+    .dates-banner {
+      display: inline-block;
+      padding: 8px 20px;
+      border-top: 1px solid #c89d54;
+      border-bottom: 1px solid #c89d54;
+      color: #f7dfb0;
+      letter-spacing: 2px;
+      font-size: 15px;
+      margin: 12px 0 22px;
+    }
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 16px auto 26px;
+      max-width: 480px;
+    }
+    .time-box {
+      background: #180f0b;
+      border: 1px solid rgba(200, 157, 84, 0.45);
+      border-radius: 10px;
+      padding: 12px 6px;
+    }
+    .time-num {
+      font-size: 24px;
+      font-weight: bold;
+      color: #f3c97b;
+    }
+    .time-lbl {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      color: #cbb590;
+      margin-top: 4px;
+    }
+    .seal-btn {
+      background: linear-gradient(135deg, #c89d54, #9c722e);
+      color: #1b110c;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      margin-bottom: 24px;
+    }
+    .seal-btn:hover { filter: brightness(1.08); }
+    .details-panel {
+      display: none;
+      text-align: left;
+      margin-top: 10px;
+    }
+    .details-panel.open { display: block; }
+    .event-box {
+      background: #2d1d16;
+      border: 1px solid rgba(200, 157, 84, 0.35);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .event-title {
+      font-size: 21px;
+      color: #f3c97b;
+      margin-bottom: 8px;
+    }
+    .event-meta {
+      font-size: 14px;
+      color: #efe2cb;
+      line-height: 1.7;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+      text-align: left;
+    }
+    .info-col {
+      background: #1b110c;
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid rgba(200, 157, 84, 0.25);
+    }
+    .info-col h3 {
+      color: #f2c879;
+      font-size: 16px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid rgba(200, 157, 84, 0.25);
+      padding-bottom: 6px;
+    }
+    .info-col p {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #e8dac2;
+    }
+    .ayah {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(200, 157, 84, 0.3);
+      color: #e6c37d;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+    @media (max-width: 500px) {
+      h1.groom { font-size: 36px; }
+      .countdown { gap: 6px; }
+      .time-num { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+    <div class="sub-top">WEDDING CELEBRATIONS · LAHORE · PAKISTAN</div>
+    <div class="hosts">MR. &amp; MRS. AMANAT ALI</div>
+    <div class="request-line">REQUEST THE PLEASURE OF YOUR COMPANY IN HONOUR OF THEIR BELOVED SON</div>
+    <h1 class="groom">Asif Ali</h1>
+    <div class="dates-banner">16 · 17 · 18 DECEMBER 2026</div>
+
+    <div class="countdown" id="countdown">
+      <div class="time-box"><div class="time-num" id="days">00</div><div class="time-lbl">DAYS</div></div>
+      <div class="time-box"><div class="time-num" id="hours">00</div><div class="time-lbl">HOURS</div></div>
+      <div class="time-box"><div class="time-num" id="minutes">00</div><div class="time-lbl">MINUTES</div></div>
+      <div class="time-box"><div class="time-num" id="seconds">00</div><div class="time-lbl">SECONDS</div></div>
+    </div>
+
+    <button class="seal-btn" id="toggleBtn" onclick="toggleDetails()">TAP THE SEAL — VIEW CEREMONIES</button>
+
+    <div class="details-panel open" id="detailsPanel">
+      <div class="event-box">
+        <div class="event-title">Mehndi Ceremony</div>
+        <div class="event-meta">
+          <strong>Day &amp; Date:</strong> Wednesday, December 16th, 2026<br />
+          <strong>Timing:</strong> Dinner at 8:00 PM<br />
+          <strong>Venue:</strong> At Home (Contact: 0301-4240592)<br />
+          <strong>Awaiting Eyes:</strong> Faiqa, Kinza, Rohab, Fiza, Ayesha, Amina, Huma, Hania, Aimal, Iman, Fareeha, Abeeha, Alishba, Anaya
+        </div>
+      </div>
+
+      <div class="event-box">
+        <div class="event-title">Barat Ceremony</div>
+        <div class="event-meta">
+          <strong>Day &amp; Date:</strong> Thursday, December 17th, 2026<br />
+          <strong>Timing:</strong> Sehra Bandi at 5:00 PM · Barat Departure at 6:00 PM<br />
+          <strong>Venue:</strong> Grand Event Hall, 813-N, Main Poonch Road, Samanabad, Lahore
+        </div>
+      </div>
+
+      <div class="event-box">
+        <div class="event-title">Walima Ceremony</div>
+        <div class="event-meta">
+          <strong>Day &amp; Date:</strong> Friday, December 18th, 2026<br />
+          <strong>Timing:</strong> Dinner at 8:00 PM<br />
+          <strong>Venue:</strong> Siddique Marquee, Shanghai Road, Near DVA Apartment, Lahore
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="info-col">
+          <h3>R.S.V.P &amp; Contact</h3>
+          <p>
+            <strong>Phones:</strong><br />
+            0301-4240592<br />
+            0329-4033038<br />
+            0300-2850999<br /><br />
+            Mr&amp;Mrs Niamat Ali<br />
+            Mr&amp;Mrs Solamat Ali<br />
+            Mr&amp;Mrs Karamat Ali<br />
+            Mr&amp;Mrs Sianaf Ali<br />
+            Mr&amp;Mrs M.Nadeem<br />
+            Mr&amp;Mrs M.Waseem
+          </p>
+        </div>
+
+        <div class="info-col">
+          <h3>Looking Forward</h3>
+          <p>
+            Mazhar Ali<br />
+            Abdullah<br />
+            Husnain<br />
+            Rohaan<br />
+            Wasif<br />
+            Qasim
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ayah">
+      وَخَلَقْنَاكُمْ أَزْوَاجًا · وَبَارَكَ اللّٰهُ لَكُمَا<br />
+      <span style="font-size: 13px; color: #d8c29e;">We look forward to your presence, love and prayers on our special days.</span>
+    </div>
+  </div>
+
+  <script>
+    const targetDate = new Date("2026-12-16T20:00:00+05:00").getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = Math.max(0, targetDate - now);
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("days").textContent = String(d).padStart(2, "0");
+      document.getElementById("hours").textContent = String(h).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(m).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(s).padStart(2, "0");
+    }
+
+    function toggleDetails() {
+      const panel = document.getElementById("detailsPanel");
+      const btn = document.getElementById("toggleBtn");
+      panel.classList.toggle("open");
+      btn.textContent = panel.classList.contains("open")
+        ? "HIDE CEREMONIES"
+        : "TAP THE SEAL — VIEW CEREMONIES";
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
